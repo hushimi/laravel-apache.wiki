@@ -9,6 +9,7 @@ git clone your-laravel-repository
 ```bash
 docker-compose up -d
 docker-compose exec myapp bash
+cd ./your-repository
 ```
 - copy .env.example as .env
 - db connection setting
